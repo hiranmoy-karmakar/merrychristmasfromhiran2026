@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07110e" />
+  <title>Noël MMXXVI — Merry Christmas 2026</title>
+  <meta
+    name="description"
+    content="An editorial winter atelier celebrating Merry Christmas 2026 with interactive candlelight, a bespoke wax-sealed keepsake studio, and winter chimes."
+  />
+
+  <!-- Progressive luxury typography with graceful system serif/sans fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Snow & Gold Stardust Canvas -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Radial Atmosphere Glow -->
+  <div class="ambient-aura" aria-hidden="true"></div>
+
+  <!-- Shared Card Arrival Banner (only shown when URL contains a shared card) -->
+  <div id="shared-banner" class="shared-banner" hidden>
+    <div class="shared-banner-inner">
+      <span class="shared-banner-dot" aria-hidden="true"></span>
+      <span id="shared-banner-text">A bespoke Merry Christmas 2026 keepsake has been sealed for you.</span>
+      <a href="#keepsake-studio" class="shared-banner-cta" id="open-shared-card-btn">Unseal Card</a>
+    </div>
+  </div>
+
+  <!-- Top Luxury Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-crest" aria-label="Noël 2026 Home">
+        <svg class="crest-star" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M12 1.5L13.9 9.1L21.5 11L13.9 12.9L12 20.5L10.1 12.9L2.5 11L10.1 9.1L12 1.5Z"
+            stroke="currentColor"
+            stroke-width="1.2"
+          />
+          <circle cx="12" cy="11" r="1.4" fill="currentColor" />
+        </svg>
+        <span class="brand-text">NOËL <span class="brand-divider">·</span> MMXXVI</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary sections">
+        <a href="#evergreen-atelier" class="nav-link">Evergreen</a>
+        <a href="#winter-moments" class="nav-link">Atelier</a>
+        <a href="#keepsake-studio" class="nav-link">Keepsake Card</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          id="snow-toggle"
+          class="control-pill is-active"
+          aria-pressed="true"
+          title="Cycle snowfall ambiance"
+        >
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2V22M4.93 4.93L19.07 19.07M2 12H22M19.07 4.93L4.93 19.07"
+              stroke="currentColor"
+              stroke-width="1.3"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="pill-label" id="snow-label">Snow: Velvet</span>
+        </button>
+
+        <button
+          type="button"
+          id="sound-toggle"
+          class="control-pill is-active"
+          aria-pressed="true"
+          title="Toggle music"
+        >
+          <svg class="pill-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 3V17.5M12 17.5C12 19.16 10.66 20.5 9 20.5C7.34 20.5 6 19.16 6 17.5C6 15.84 7.34 14.5 9 14.5C10.66 14.5 12 15.84 12 17.5ZM12 6.5L19 4.5V15.5M19 15.5C19 17.16 17.66 18.5 16 18.5C14.34 18.5 13 17.16 13 15.5C13 13.84 14.34 12.5 16 12.5C17.66 12.5 19 13.84 19 15.5Z"
+              stroke="currentColor"
+              stroke-width="1.3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span class="pill-label" id="sound-label">Music: On</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: EDITORIAL HERO -->
+    <section id="hero" class="hero-section">
+      <div class="hero-frame">
+        <!-- Corner Filigree Accents -->
+        <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+        <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+        <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span>DECEMBER 25</span>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>WINTER SOLSTICE EDITION</span>
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>2026</span>
+          </p>
+
+          <h1 class="hero-title" aria-label="Merry Christmas 2026">
+            <span class="title-script">Merry</span>
+            <span class="title-display">CHRISTMAS</span>
+            <span class="title-year">
+              <span class="year-line" aria-hidden="true"></span>
+              <span>2026</span>
+              <span class="year-line" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero-lead">
+            Warmth in the quiet dark, gilt light upon the evergreen, and serene wishes carried into the coming year.
+          </p>
+
+          <!-- Live Solstice / Holiday Timepiece -->
+          <div class="timepiece-card" aria-live="polite">
+            <div class="timepiece-status" id="holiday-status-label">Christmas Day · In Celebration</div>
+            <div class="timepiece-grid" id="timepiece-grid">
+              <div class="time-unit">
+                <span class="time-value" id="cd-days">00</span>
+                <span class="time-label" id="cd-days-label">Days</span>
+              </div>
+              <span class="time-sep" aria-hidden="true">:</span>
+              <div class="time-unit">
+                <span class="time-value" id="cd-hours">00</span>
+                <span class="time-label">Hours</span>
+              </div>
+              <span class="time-sep" aria-hidden="true">:</span>
+              <div class="time-unit">
+                <span class="time-value" id="cd-mins">00</span>
+                <span class="time-label">Minutes</span>
+              </div>
+              <span class="time-sep" aria-hidden="true">:</span>
+              <div class="time-unit">
+                <span class="time-value" id="cd-secs">00</span>
+                <span class="time-label">Seconds</span>
+              </div>
+            </div>
+            <div class="timepiece-caption" id="holiday-caption">Until New Year’s Eve 2027 · Local Time</div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#evergreen-atelier" class="btn btn-primary" id="hero-tree-cta">
+              <span>Illuminate the Evergreen</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 4V16M10 16L5 11M10 16L15 11" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#keepsake-studio" class="btn btn-secondary">
+              <span>Seal a Keepsake Card</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE ARCHITECTURAL EVERGREEN TREE -->
+    <section id="evergreen-atelier" class="section evergreen-section">
+      <div class="section-header">
+        <p class="eyebrow">NOËL ATELIER · INTERACTIVE SCULPTURE</p>
+        <h2 class="section-title">The Illuminated Evergreen</h2>
+        <p class="section-subtitle">
+          Select an ornament to awaken its winter wish, touch the North Star to cascade light across the boughs, or shift the salon’s candlelit palette.
+        </p>
+      </div>
+
+      <div class="evergreen-layout">
+        <!-- Interactive Architectural SVG Tree -->
+        <div class="tree-stage" data-palette="champagne" id="tree-stage">
+          <div class="tree-halo" aria-hidden="true"></div>
+          <svg
+            id="luxury-tree-svg"
+            class="luxury-tree-svg"
+            viewBox="0 0 420 540"
+            fill="none"
+            role="img"
+            aria-label="Interactive illuminated gold wire Christmas tree with clickable wish ornaments"
+          >
+            <defs>
+              <linearGradient id="goldStroke" x1="210" y1="30" x2="210" y2="490" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f8e7c2" />
+                <stop offset="50%" stop-color="#dfb872" />
+                <stop offset="100%" stop-color="#8c6831" />
+              </linearGradient>
+              <radialGradient id="starGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fff9eb" stop-opacity="0.95" />
+                <stop offset="45%" stop-color="#e6c88a" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#e6c88a" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="pineFill" x1="210" y1="80" x2="210" y2="455" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#143228" stop-opacity="0.88" />
+                <stop offset="100%" stop-color="#07130f" stop-opacity="0.95" />
+              </linearGradient>
+              <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Celestial Orbit Rings behind Tree -->
+            <circle cx="210" cy="240" r="175" stroke="rgba(230,200,138,0.1)" stroke-width="1" stroke-dasharray="2 6" />
+            <circle cx="210" cy="240" r="128" stroke="rgba(230,200,138,0.08)" stroke-width="1" />
+
+            <!-- Ground Plinth & Shadow -->
+            <ellipse cx="210" cy="485" rx="110" ry="12" fill="rgba(0,0,0,0.45)" />
+            <path d="M188 452H232L242 480H178L188 452Z" fill="#0d1c17" stroke="url(#goldStroke)" stroke-width="1.2" />
+            <line x1="170" y1="480" x2="250" y2="480" stroke="url(#goldStroke)" stroke-width="1.4" />
+
+            <!-- Layered Architectural Pine Tiers -->
+            <path d="M210 78L278 188C236 178 184 178 142 188L210 78Z" fill="url(#pineFill)" stroke="url(#goldStroke)" stroke-width="1.2" />
+            <path d="M210 144L306 286C245 270 175 270 114 286L210 144Z" fill="url(#pineFill)" stroke="url(#goldStroke)" stroke-width="1.2" />
+            <path d="M210 226L336 392C258 370 162 370 84 392L210 226Z" fill="url(#pineFill)" stroke="url(#goldStroke)" stroke-width="1.2" />
+            <path d="M210 310L358 454C264 434 156 434 62 454L210 310Z" fill="url(#pineFill)" stroke="url(#goldStroke)" stroke-width="1.3" />
+
+            <!-- Delicate Gilded Garlands -->
+            <path class="tree-garland" d="M168 150C196 172 224 172 252 150" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 4" />
+            <path class="tree-garland" d="M138 242C185 276 235 276 282 242" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 4" />
+            <path class="tree-garland" d="M108 338C176 382 244 382 312 338" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 4" />
+            <path class="tree-garland" d="M84 422C168 462 252 462 336 422" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 4" />
+
+            <!-- Center Spine Light -->
+            <line x1="210" y1="78" x2="210" y2="452" stroke="rgba(230,200,138,0.22)" stroke-width="1" />
+
+            <!-- North Star Topper (Clickable) -->
+            <g id="tree-star-btn" class="tree-star-group" tabindex="0" role="button" aria-label="Trigger North Star light cascade">
+              <circle cx="210" cy="52" r="34" fill="url(#starGlow)" class="star-aura" />
+              <path
+                d="M210 22L214.5 46.5L239 51L214.5 55.5L210 80L205.5 55.5L181 51L205.5 46.5L210 22Z"
+                fill="#f8e7c2"
+                stroke="#fff6e0"
+                stroke-width="1"
+                filter="url(#softGlow)"
+              />
+              <path d="M196 37L224 65M224 37L196 65" stroke="#f8e7c2" stroke-width="0.9" stroke-opacity="0.7" />
+            </g>
+
+            <!-- Interactive Ornament Nodes (8 Curated Ornaments) -->
+            <g class="ornament-layer" id="ornament-layer">
+              <g class="ornament-node is-lit" data-id="0" tabindex="0" role="button" aria-label="Ornament: Serenity">
+                <circle class="ornament-halo" cx="210" cy="134" r="16" />
+                <circle class="ornament-gem" cx="210" cy="134" r="7.5" />
+                <circle class="ornament-spec" cx="207.8" cy="131.5" r="2" />
+              </g>
+              <g class="ornament-node is-lit" data-id="1" tabindex="0" role="button" aria-label="Ornament: Warmth">
+                <circle class="ornament-halo" cx="172" cy="212" r="16" />
+                <circle class="ornament-gem" cx="172" cy="212" r="8" />
+                <circle class="ornament-spec" cx="169.5" cy="209.5" r="2" />
+              </g>
+              <g class="ornament-node" data-id="2" tabindex="0" role="button" aria-label="Ornament: Wonder">
+                <circle class="ornament-halo" cx="250" cy="222" r="16" />
+                <circle class="ornament-gem" cx="250" cy="222" r="7.5" />
+                <circle class="ornament-spec" cx="247.8" cy="219.8" r="2" />
+              </g>
+              <g class="ornament-node is-lit" data-id="3" tabindex="0" role="button" aria-label="Ornament: Grace">
+                <circle class="ornament-halo" cx="144" cy="316" r="17" />
+                <circle class="ornament-gem" cx="144" cy="316" r="8.5" />
+                <circle class="ornament-spec" cx="141.5" cy="313.5" r="2.2" />
+              </g>
+              <g class="ornament-node" data-id="4" tabindex="0" role="button" aria-label="Ornament: Luminous">
+                <circle class="ornament-halo" cx="212" cy="296" r="17" />
+                <circle class="ornament-gem" cx="212" cy="296" r="8.5" />
+                <circle class="ornament-spec" cx="209.5" cy="293.5" r="2.2" />
+              </g>
+              <g class="ornament-node is-lit" data-id="5" tabindex="0" role="button" aria-label="Ornament: Gratitude">
+                <circle class="ornament-halo" cx="278" cy="322" r="17" />
+                <circle class="ornament-gem" cx="278" cy="322" r="8.5" />
+                <circle class="ornament-spec" cx="275.5" cy="319.5" r="2.2" />
+              </g>
+              <g class="ornament-node" data-id="6" tabindex="0" role="button" aria-label="Ornament: Hope">
+                <circle class="ornament-halo" cx="118" cy="404" r="18" />
+                <circle class="ornament-gem" cx="118" cy="404" r="9" />
+                <circle class="ornament-spec" cx="115.2" cy="401.2" r="2.3" />
+              </g>
+              <g class="ornament-node is-lit" data-id="7" tabindex="0" role="button" aria-label="Ornament: 2027 Promise">
+                <circle class="ornament-halo" cx="298" cy="406" r="18" />
+                <circle class="ornament-gem" cx="298" cy="406" r="9" />
+                <circle class="ornament-spec" cx="295.2" cy="403.2" r="2.3" />
+              </g>
+            </g>
+
+            <!-- Custom User Wish Ornaments Layer -->
+            <g id="custom-ornament-layer"></g>
+          </svg>
+        </div>
+
+        <!-- Tree Controls & Ornament Blessing Inspector -->
+        <aside class="tree-panel">
+          <div class="panel-card">
+            <span class="panel-tag">Active Ornament</span>
+            <h3 class="ornament-detail-title" id="ornament-title">Serenity</h3>
+            <p class="ornament-detail-quote" id="ornament-quote">
+              “May the quiet hush of winter snow bring stillness to your thoughts and clarity to every step ahead.”
+            </p>
+            <div class="ornament-meta">
+              <span id="lit-counter">5 of 8 ornaments illuminated</span>
+              <button type="button" class="text-action" id="light-all-btn">Illuminate All</button>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <span class="panel-tag">Illumination Palette</span>
+            <div class="palette-grid" role="group" aria-label="Tree lighting theme">
+              <button type="button" class="palette-btn is-selected" data-palette="champagne">
+                <span class="swatch swatch-champagne" aria-hidden="true"></span>
+                <span>Champagne</span>
+              </button>
+              <button type="button" class="palette-btn" data-palette="crimson">
+                <span class="swatch swatch-crimson" aria-hidden="true"></span>
+                <span>Velvet Crimson</span>
+              </button>
+              <button type="button" class="palette-btn" data-palette="frost">
+                <span class="swatch swatch-frost" aria-hidden="true"></span>
+                <span>Starlight Frost</span>
+              </button>
+              <button type="button" class="palette-btn" data-palette="aurora">
+                <span class="swatch swatch-aurora" aria-hidden="true"></span>
+                <span>Aurora Pine</span>
+              </button>
+            </div>
+          </div>
+
+          <form class="panel-card wish-form" id="wish-form">
+            <label for="wish-input" class="panel-tag">Hang a Personal Wish on the Tree</label>
+            <div class="wish-input-row">
+              <input
+                type="text"
+                id="wish-input"
+                maxlength="48"
+                placeholder="Write a 2027 wish or name…"
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-gold-compact">Hang</button>
+            </div>
+            <p class="wish-helper" id="wish-helper">Your wish becomes a glowing keepsake star saved on this browser.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CURATED WINTER MOMENTS (BENTO ATELIER) -->
+    <section id="winter-moments" class="section moments-section">
+      <div class="section-header">
+        <p class="eyebrow">WINTER SALON · TACTILE RITUALS</p>
+        <h2 class="section-title">Moments of December Light</h2>
+        <p class="section-subtitle">
+          Small sensory rituals crafted for a quiet Christmas evening — light the tapers, chime the crystal bells, or draw a seasonal blessing.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Bento Card 1: Beeswax Tapers -->
+        <article class="bento-card candle-card">
+          <div class="bento-head">
+            <span class="panel-tag">Ritual I</span>
+            <h3>Three Beeswax Tapers</h3>
+          </div>
+          <p class="bento-copy">Click any candle to kindle or rest its flame for Peace, Joy, and New Beginnings.</p>
+          <div class="candles-stage" role="group" aria-label="Interactive Christmas candles">
+            <button type="button" class="candle-unit is-lit" data-candle="Peace" aria-pressed="true">
+              <span class="candle-flame" aria-hidden="true"></span>
+              <span class="candle-wick" aria-hidden="true"></span>
+              <span class="candle-body candle-tall"></span>
+              <span class="candle-label">Peace</span>
+            </button>
+            <button type="button" class="candle-unit is-lit" data-candle="Joy" aria-pressed="true">
+              <span class="candle-flame" aria-hidden="true"></span>
+              <span class="candle-wick" aria-hidden="true"></span>
+              <span class="candle-body candle-mid"></span>
+              <span class="candle-label">Joy</span>
+            </button>
+            <button type="button" class="candle-unit" data-candle="Beginnings" aria-pressed="false">
+              <span class="candle-flame" aria-hidden="true"></span>
+              <span class="candle-wick" aria-hidden="true"></span>
+              <span class="candle-body candle-short"></span>
+              <span class="candle-label">2027</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Bento Card 2: Crystal Music Box Chimes -->
+        <article class="bento-card chimes-card">
+          <div class="bento-head">
+            <span class="panel-tag">Ritual II</span>
+            <h3>Celesta Crystal Chimes</h3>
+          </div>
+          <p class="bento-copy">Strike the tuned gold chimes to play a winter melody, or let the atelier play a short carol phrase.</p>
+          <div class="chime-bars" role="group" aria-label="Playable winter chimes">
+            <button type="button" class="chime-bar" data-note="C5" aria-label="Chime note C5">
+              <span class="chime-rod rod-1"></span>
+              <span class="chime-note">C</span>
+            </button>
+            <button type="button" class="chime-bar" data-note="D5" aria-label="Chime note D5">
+              <span class="chime-rod rod-2"></span>
+              <span class="chime-note">D</span>
+            </button>
+            <button type="button" class="chime-bar" data-note="E5" aria-label="Chime note E5">
+              <span class="chime-rod rod-3"></span>
+              <span class="chime-note">E</span>
+            </button>
+            <button type="button" class="chime-bar" data-note="G5" aria-label="Chime note G5">
+              <span class="chime-rod rod-4"></span>
+              <span class="chime-note">G</span>
+            </button>
+            <button type="button" class="chime-bar" data-note="A5" aria-label="Chime note A5">
+              <span class="chime-rod rod-5"></span>
+              <span class="chime-note">A</span>
+            </button>
+            <button type="button" class="chime-bar" data-note="C6" aria-label="Chime note C6">
+              <span class="chime-rod rod-6"></span>
+              <span class="chime-note">C′</span>
+            </button>
+          </div>
+          <div class="chime-footer">
+            <button type="button" class="btn btn-secondary btn-compact" id="play-carol-btn">
+              Play Winter Phrase
+            </button>
+          </div>
+        </article>
+
+        <!-- Bento Card 3: Seasonal Toast Generator -->
+        <article class="bento-card toast-card">
+          <div class="bento-head">
+            <span class="panel-tag">Ritual III</span>
+            <h3>Solstice &amp; Noël Blessing</h3>
+          </div>
+          <blockquote class="blessing-quote" id="blessing-quote">
+            “Here is to fireside laughter that outlasts the frost, friendships held close across every mile, and a gentler, brighter 2027.”
+          </blockquote>
+          <div class="toast-footer">
+            <span class="blessing-edition" id="blessing-edition">Edition I of VI</span>
+            <button type="button" class="text-action" id="next-blessing-btn">Draw Another Blessing →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: BESPOKE WAX-SEALED KEEPSAKE CARD STUDIO -->
+    <section id="keepsake-studio" class="section studio-section">
+      <div class="section-header">
+        <p class="eyebrow">BESPOKE EDITION · KEEPSAKE STUDIO</p>
+        <h2 class="section-title">Compose a Wax-Sealed Card</h2>
+        <p class="section-subtitle">
+          Personalize a Christmas 2026 keepsake card, break the crimson wax seal to reveal the message, share a direct link, or export a high-resolution portrait print.
+        </p>
+      </div>
+
+      <div class="studio-layout">
+        <!-- Form Controls -->
+        <form class="studio-controls" id="card-studio-form">
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="card-to">Recipient</label>
+              <input type="text" id="card-to" maxlength="40" placeholder="Recipient" value="" />
+            </div>
+            <div class="field-group">
+              <label for="card-from">Signed By</label>
+              <input type="text" id="card-from" maxlength="40" placeholder="HIRAN" value="HIRAN" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="label-row">
+              <label for="card-message">Holiday Message</label>
+              <button type="button" class="text-action" id="cycle-preset-msg">Insert Classic Greeting</button>
+            </div>
+            <textarea id="card-message" rows="3" maxlength="240" placeholder="Write your Christmas 2026 greeting…">May your Christmas be wrapped in quiet wonder, golden light, and the company of everyone you hold dear.</textarea>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field-group">
+              <span class="field-label">Paper Finish</span>
+              <div class="segmented-group" role="group" aria-label="Card paper finish">
+                <button type="button" class="seg-btn is-selected" data-paper="obsidian">Obsidian</button>
+                <button type="button" class="seg-btn" data-paper="ivory">Ivory</button>
+                <button type="button" class="seg-btn" data-paper="sapphire">Midnight</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">Wax Seal Crest</span>
+              <div class="segmented-group" role="group" aria-label="Wax seal crest">
+                <button type="button" class="seg-btn is-selected" data-seal="star">Star</button>
+                <button type="button" class="seg-btn" data-seal="flake">Snowflake</button>
+                <button type="button" class="seg-btn" data-seal="crest">2026</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-actions">
+            <button type="button" class="btn btn-primary" id="toggle-seal-btn">
+              <span id="toggle-seal-label">Seal Envelope</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="copy-link-btn">Copy Share Link</button>
+            <button type="button" class="btn btn-secondary" id="download-png-btn">Download PNG</button>
+          </div>
+
+          <p class="studio-feedback" id="studio-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Live Interactive Physical Card Preview -->
+        <div class="card-stage">
+          <div
+            id="keepsake-card"
+            class="keepsake-card paper-obsidian is-unsealed"
+            tabindex="0"
+            aria-label="Interactive Christmas 2026 keepsake card preview"
+          >
+            <!-- Inner Gold Engraved Border -->
+            <div class="card-gold-border" aria-hidden="true"></div>
+
+            <!-- Open Card Content -->
+            <div class="card-interior">
+              <div class="card-top-meta">
+                <span class="card-monogram">NOËL · MMXXVI</span>
+                <span class="card-date">25 · XII · 2026</span>
+              </div>
+
+              <div class="card-body">
+                <p class="card-salutation">
+                  <span class="salutation-prefix">For</span>
+                  <span id="preview-to"></span>
+                </p>
+
+                <h3 class="card-headline">
+                  <span class="card-script">Merry</span>
+                  <span class="card-serif">Christmas</span>
+                </h3>
+
+                <p class="card-msg-text" id="preview-message">
+                  May your Christmas be wrapped in quiet wonder, golden light, and the company of everyone you hold dear.
+                </p>
+              </div>
+
+              <div class="card-bottom-meta">
+                <div class="card-signature-block">
+                  <span class="signature-rule" aria-hidden="true"></span>
+                  <span id="preview-from">HIRAN</span>
+                </div>
+                <div class="card-mini-seal" id="preview-mini-seal" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <!-- Closed Envelope / Wax Seal Overlay -->
+            <div class="card-envelope-flap" id="card-envelope-flap">
+              <div class="flap-pattern" aria-hidden="true"></div>
+              <p class="flap-recipient">
+                <span class="flap-label">A Private Keepsake For</span>
+                <strong id="flap-to"></strong>
+              </p>
+              <button
+                type="button"
+                class="wax-seal-btn"
+                id="wax-seal-btn"
+                aria-label="Break wax seal to open Christmas card"
+              >
+                <span class="wax-seal-ring"></span>
+                <span class="wax-seal-emblem" id="wax-seal-emblem">✦</span>
+                <span class="wax-seal-hint">Click Seal to Unseal</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-crest">
+        <span class="footer-line" aria-hidden="true"></span>
+        <span class="footer-mark">NOËL MMXXVI</span>
+        <span class="footer-line" aria-hidden="true"></span>
+      </div>
+      <p class="footer-text">Merry Christmas 2026 — Crafted in obsidian, candlelight, and champagne gold.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
